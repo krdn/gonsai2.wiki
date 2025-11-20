@@ -227,5 +227,17 @@ Actions → Release → Run workflow
 - [[CI-CD-트러블슈팅]] - 문제 해결
 
 ---
+```
+  🚀 다음 단계
+
+  이제 CI/CD 워크플로우를 커밋하고 푸시하면 자동으로 실행됩니다:
+
+  cd /home/gon/projects/gonsai2
+  git add .
+  git commit -m "ci: implement comprehensive CI/CD pipeline"
+  git push origin feature/error-msg
+
+```
+
 
 **생성일**: 2025-11-21
